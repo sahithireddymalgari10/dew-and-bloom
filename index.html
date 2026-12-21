@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dew & Bloom | Skincare</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Dew & Bloom<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="cart-button">
+                🛒 Cart <span id="cartCount">0</span>
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    YOUR DAILY DOSE OF SELF CARE
+                </p>
+
+                <h1>
+                    Let Your Skin
+                    <span>Bloom Naturally.</span>
+                </h1>
+
+                <p>
+                    Discover simple skincare essentials
+                    designed to make your daily routine
+                    feel special.
+                </p>
+
+                <a href="#shop" class="shop-btn">
+                    Explore Collection
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=700"
+                    alt="Skincare products">
+            </div>
+
+        </section>
+
+        <section class="features">
+
+            <div>
+                <h3>Gentle Care</h3>
+                <p>Thoughtful everyday routines</p>
+            </div>
+
+            <div>
+                <h3>Simple Beauty</h3>
+                <p>Less clutter, more care</p>
+            </div>
+
+            <div>
+                <h3>Feel Good</h3>
+                <p>Make time for yourself</p>
+            </div>
+
+        </section>
+
+        <section id="shop" class="shop-section">
+
+            <p class="section-subtitle">OUR COLLECTION</p>
+
+            <h2>Discover Your Essentials</h2>
+
+            <p>
+                Your skincare journey starts here.
+            </p>
+
+           
+<div class="shop-controls">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search skincare products..."
+    >
+
+   
+       
+<select id="categoryFilter">
+    <option value="all">All Categories</option>
+    <option value="Serum">Serums</option>
+    <option value="Cleanser">Cleansers</option>
+    <option value="Moisturizer">Moisturizers</option>
+    <option value="Cream">Creams</option>
+    <option value="Mist">Face Mists</option>
+    <option value="Toner">Toners</option>
+    <option value="Sunscreen">Sunscreens</option>
+    <option value="Face Oil">Face Oils</option>
+    <option value="Mask">Face Masks</option>
+</select>
+
+    
+
+    <select id="sortProducts">
+        <option value="default">Sort By</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="name">Name: A to Z</option>
+    </select>
+
+</div>
+
+<div id="productContainer"
+     class="product-container">
+</div>
+
+
+                <!-- Products will be added using JavaScript -->
+
+          
+
+        <section id="about" class="about-section">
+
+            <h2>Beauty Begins With Self Care</h2>
+
+            <p>
+                At Dew & Bloom, we believe skincare
+                is more than a routine. It is a moment
+                to slow down and care for yourself.
+            </p>
+
+        </section>
+
+        <section id="contact" class="contact-section">
+
+            <h2>Stay Connected</h2>
+
+            <p>
+                Thank you for visiting Dew & Bloom.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Dew & Bloom. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
