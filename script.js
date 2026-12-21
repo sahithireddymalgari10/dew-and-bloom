@@ -14,7 +14,7 @@ const products = [
         price: 499,
         category: "Serum",
         description: "A lightweight serum for everyday skincare.",
-        image: "./serum.jpg"
+        image: "serum.jpg"
     },
 
     {
@@ -23,7 +23,7 @@ const products = [
         price: 299,
         category: "Cleanser",
         description: "A gentle daily facial cleansing product.",
-        image: "images/cleanser.jpg"
+        image: "cleanser.jpg"
     },
 
     {
@@ -32,7 +32,7 @@ const products = [
         price: 399,
         category: "Moisturizer",
         description: "A moisturizing cream for daily care.",
-        image: "images/moisturizer.jpg"
+        image: "moisturizer.jpg"
     },
 
     {
@@ -41,7 +41,7 @@ const products = [
         price: 599,
         category: "Serum",
         description: "A brightening-inspired skincare serum.",
-        image: "images/vitamin-c.jpg"
+        image: "vitamin-c.jpg"
     },
 
     {
@@ -50,7 +50,7 @@ const products = [
         price: 449,
         category: "Cream",
         description: "A rich cream for your evening routine.",
-        image: "images/night-cream.jpg"
+        image: "night-cream.jpg"
     },
 
     {
@@ -59,7 +59,7 @@ const products = [
         price: 249,
         category: "Mist",
         description: "A refreshing facial mist for daily use.",
-        image: "images/mist.jpg"
+        image: "mist.jpg"
     },
 
 
@@ -69,7 +69,7 @@ const products = [
     price: 349,
     category: "Toner",
     description: "A refreshing toner for hydrated skin.",
-    image: "images/toner.jpg"
+    image: "toner.jpg"
 },
 
 {
@@ -78,7 +78,7 @@ const products = [
     price: 549,
     category: "Sunscreen",
     description: "Lightweight daily sun protection.",
-    image: "images/sunscreen.jpg"
+    image: "sunscreen.jpg"
 },
 
 {
@@ -87,7 +87,7 @@ const products = [
     price: 399,
     category: "Face Oil",
     description: "A nourishing facial oil for your skincare routine.",
-    image: "images/face-oil.webp"
+    image: "face-oil.webp"
 },
 
 {
@@ -96,7 +96,7 @@ const products = [
     price: 499,
     category: "Mask",
     description: "A creamy overnight skincare mask.",
-    image: "images/sleeping-mask.jpg"
+    image: "sleeping-mask.jpg"
 },
 
 
@@ -106,7 +106,7 @@ const products = [
     price: 199,
     category: "Moisturizer",
     description: "A lightweight aloe-inspired gel.",
-    image: "images/aloe-gel.jpg"
+    image: "aloe-gel.jpg"
 },
 
 {
@@ -115,7 +115,7 @@ const products = [
     price: 299,
     category: "Cream",
     description: "A gentle cream for your under-eye routine.",
-    image: "images/eye-cream.png"
+    image: "eye-cream.png"
 }
 
 
