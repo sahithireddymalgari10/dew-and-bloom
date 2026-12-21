@@ -14,7 +14,7 @@ const products = [
         price: 499,
         category: "Serum",
         description: "A lightweight serum for everyday skincare.",
-        image: "images/serum.jpg"
+        image: "./serum.jpg"
     },
 
     {
