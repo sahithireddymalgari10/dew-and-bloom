@@ -1,1072 +1,290 @@
 
-/* =====================================
-   DEW & BLOOM
-   LUXURY PINK AND WHITE DESIGN
-===================================== */
-
-:root {
-  --ink: #38272e;
-  --muted: #89777e;
-  --rose: #b96d86;
-  --rose-dark: #96516a;
-  --blush: #f8e9ee;
-  --blush-light: #fff7f9;
-  --line: #eedde3;
-  --white: #fff;
-
-  --serif: "Playfair Display", Georgia, serif;
-  --sans: "DM Sans", Arial, sans-serif;
-
-  --shadow: 0 16px 45px rgba(94, 52, 68, .09);
-}
-
-
-/* GENERAL STYLING */
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: var(--sans);
-  background: #fffdfd;
-  color: var(--ink);
-  line-height: 1.65;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-button,
-input,
-select {
-  font: inherit;
-}
-
-button,
-a,
-select {
-  -webkit-tap-highlight-color: transparent;
-}
-
-button {
-  cursor: pointer;
-}
-
-
-/* ANNOUNCEMENT BAR */
-
-.announcement-bar {
-  min-height: 34px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 6px 16px;
-
-  background: #ead0d9;
-  color: #654451;
-
-  font-size: 10px;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  text-align: center;
-}
-
-.announcement-bar span {
-  color: var(--rose-dark);
-}
-
-
-/* NAVIGATION */
-
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-
-  background: rgba(255,253,253,.94);
-  backdrop-filter: blur(14px);
-
-  border-bottom: 1px solid rgba(238,221,227,.75);
-}
-
-.navbar {
-  max-width: 1280px;
-  min-height: 78px;
-  margin: auto;
-  padding: 14px 34px;
-
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 28px;
-}
-
-.logo {
-  font-family: var(--serif);
-  font-size: 29px;
-  font-weight: 600;
-  letter-spacing: -1.2px;
-  white-space: nowrap;
-}
-
-.logo span {
-  color: var(--rose);
-}
-
-.nav-links {
-  list-style: none;
-
-  display: flex;
-  align-items: center;
-  gap: 36px;
-}
-
-.nav-links a {
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  color: #66535b;
-
-  transition: color .2s;
-}
-
-.nav-links a:hover {
-  color: var(--rose);
-}
-
-.cart-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-
-  padding: 10px 17px;
-
-  border: 1px solid var(--line);
-  border-radius: 30px;
-
-  background: #fff;
-  color: var(--ink);
-
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.cart-button > span:first-child {
-  font-size: 20px;
-  color: var(--rose);
-  line-height: 1;
-}
-
-.cart-count {
-  display: inline-grid;
-  place-items: center;
-
-  min-width: 21px;
-  height: 21px;
-  padding: 0 5px;
-
-  border-radius: 50%;
-  background: var(--rose);
-  color: #fff;
-
-  font-size: 10px;
-}
-
-
-/* HERO SECTION */
-
-.hero {
-  max-width: 1280px;
-  min-height: 590px;
-  margin: auto;
-  padding: 76px 48px 82px;
-
-  display: grid;
-  grid-template-columns: 1fr 1.02fr;
-  align-items: center;
-  gap: 70px;
-
-  position: relative;
-  overflow: hidden;
-}
-
-.hero-content {
-  max-width: 510px;
-  position: relative;
-  z-index: 1;
-}
-
-.eyebrow,
-.section-subtitle {
-  color: var(--rose);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 2.3px;
-  text-transform: uppercase;
-}
-
-.eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 23px;
-}
-
-.eyebrow span {
-  width: 25px;
-  height: 1px;
-  background: var(--rose);
-}
-
-.hero h1 {
-  font-family: var(--serif);
-  font-size: clamp(48px,5.5vw,76px);
-  line-height: 1.08;
-  letter-spacing: -2.5px;
-  font-weight: 500;
-  margin-bottom: 22px;
-}
-
-.hero h1 em,
-.ritual-copy h2 em {
-  color: var(--rose);
-  font-weight: 500;
-}
-
-.hero-copy {
-  max-width: 430px;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.9;
-  margin-bottom: 30px;
-}
-
-.shop-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 28px;
-
-  padding: 15px 23px;
-
-  background: var(--rose);
-  color: white;
-  border-radius: 2px;
-
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-
-  transition: background .25s, transform .25s;
-}
-
-.shop-btn:hover {
-  background: var(--rose-dark);
-  transform: translateY(-2px);
-}
-
-.shop-btn span {
-  font-size: 17px;
-}
-
-.hero-note {
-  margin-top: 20px;
-  color: #a18d94;
-  font-family: var(--serif);
-  font-size: 13px;
-  font-style: italic;
-}
-
-
-/* HERO IMAGE */
-
-.hero-image {
-  min-height: 420px;
-  height: 100%;
-  position: relative;
-  background: var(--blush);
-}
-
-.hero-image::before {
-  content: "";
-  position: absolute;
-  inset: 18px -18px -18px 18px;
-
-  border: 1px solid #e8cbd5;
-  pointer-events: none;
-}
-
-.hero-image img {
-  width: 100%;
-  height: 100%;
-  min-height: 420px;
-  max-height: 490px;
-
-  object-fit: cover;
-  display: block;
-  position: relative;
-}
-
-.hero-image-note {
-  position: absolute;
-  right: -1px;
-  bottom: 0;
-
-  padding: 17px 22px;
-
-  background: rgba(255,255,255,.94);
-
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-
-.hero-image-note span {
-  color: var(--rose);
-  font-size: 9px;
-  letter-spacing: 1.8px;
-  font-weight: 700;
-}
-
-.hero-image-note strong {
-  font-family: var(--serif);
-  font-size: 17px;
-  font-weight: 500;
-}
-
-.hero-decoration {
-  position: absolute;
-  right: 42%;
-  bottom: 48px;
-
-  color: #e8cbd5;
-  font-size: 55px;
-}
-
-
-/* BENEFITS */
-
-.benefits {
-  background: var(--blush-light);
-
-  border-top: 1px solid #f4e8ec;
-  border-bottom: 1px solid #f4e8ec;
-
-  padding: 25px max(30px, calc((100% - 1120px)/2));
-
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 24px;
-}
-
-.benefit-item {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 14px;
-}
-
-.benefit-icon {
-  display: grid;
-  place-items: center;
-
-  width: 39px;
-  height: 39px;
-
-  border: 1px solid #e7cbd5;
-  border-radius: 50%;
-
-  color: var(--rose);
-  font-size: 19px;
-}
-
-.benefit-item h3 {
-  font-family: var(--serif);
-  font-size: 15px;
-  font-weight: 600;
-}
-
-.benefit-item p {
-  color: var(--muted);
-  font-size: 11px;
-}
-
-
-/* SHOP SECTION */
-
-.shop-section {
-  padding: 96px 32px 105px;
-  text-align: center;
-}
-
-.section-heading {
-  max-width: 680px;
-  margin: 0 auto 42px;
-}
-
-.section-heading h2,
-.newsletter h2 {
-  margin: 12px 0 9px;
-
-  font-family: var(--serif);
-  font-size: clamp(32px,4vw,45px);
-  font-weight: 500;
-  letter-spacing: -.8px;
-}
-
-.section-heading > p:last-child,
-.newsletter > p:not(.section-subtitle) {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-
-/* SEARCH AND FILTERS */
-
-.shop-toolbar {
-  max-width: 1180px;
-  margin: 0 auto 30px;
-
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
-
-.shop-controls {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.search-wrap {
-  min-width: 255px;
-
-  display: flex;
-  align-items: center;
-  gap: 9px;
-
-  padding: 0 15px;
-
-  border: 1px solid var(--line);
-  background: white;
-}
-
-.search-wrap > span {
-  color: var(--rose);
-  font-size: 22px;
-}
-
-.shop-controls input {
-  width: 100%;
-  min-height: 43px;
-
-  border: 0;
-  outline: 0;
-
-  color: var(--ink);
-  background: transparent;
-  font-size: 12px;
-}
-
-.shop-controls select {
-  min-height: 43px;
-  padding: 0 13px;
-
-  border: 1px solid var(--line);
-  border-radius: 0;
-
-  background: white;
-  color: #66535b;
-
-  outline: none;
-  font-size: 11px;
-}
-
-.shop-controls input:focus,
-.shop-controls select:focus {
-  border-color: var(--rose);
-}
-
-.toolbar-note {
-  color: #a18d94;
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 13px;
-}
-
-
-/* PRODUCT CARDS */
-
-.product-container {
-  max-width: 1180px;
-  margin: 0 auto;
-
-  display: grid;
-  grid-template-columns: repeat(3,minmax(0,1fr));
-  gap: 27px;
-
-  text-align: left;
-}
-
-.product-card {
-  min-width: 0;
-
-  display: flex;
-  flex-direction: column;
-
-  background: white;
-  border: 1px solid #f1e6ea;
-
-  transition: transform .3s ease, box-shadow .3s ease;
-}
-
-.product-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow);
-}
-
-.product-card img {
-  width: 100%;
-  height: 285px;
-
-  display: block;
-  object-fit: cover;
-
-  background: var(--blush-light);
-}
-
-.product-info {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-
-  padding: 20px 21px 22px;
-}
-
-.product-info h3 {
-  color: var(--ink);
-  font-family: var(--serif);
-  font-size: 19px;
-  font-weight: 600;
-  margin-bottom: 5px;
-}
-
-.product-info p {
-  min-height: 42px;
-
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.7;
-
-  margin-bottom: 13px;
-}
-
-.product-price {
-  display: block;
-  margin: 0 0 15px;
-
-  color: var(--rose-dark);
-  font-size: 17px;
-  font-weight: 700;
-}
-
-.product-actions {
-  display: flex;
-  gap: 9px;
-  flex-wrap: wrap;
-  margin-top: auto;
-}
-
-.add-btn,
-.details-btn {
-  min-height: 39px;
-  padding: 9px 14px;
-
-  border: 1px solid var(--rose);
-  border-radius: 0;
-
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: .6px;
-  text-transform: uppercase;
-
-  transition: all .2s;
-}
-
-.add-btn {
-  background: var(--rose);
-  color: white;
-}
-
-.add-btn:hover {
-  background: var(--rose-dark);
-  border-color: var(--rose-dark);
-}
-
-.details-btn {
-  background: white;
-  color: var(--rose-dark);
-}
-
-.details-btn:hover {
-  background: var(--blush-light);
-}
-
-.no-products {
-  grid-column: 1 / -1;
-  padding: 55px 20px;
-  color: var(--muted);
-  text-align: center;
-}
-
-
-/* ABOUT / BRAND STORY */
-
-.ritual-banner {
-  max-width: 1180px;
-  margin: 0 auto 95px;
-  padding: 65px 8%;
-
-  background: var(--blush-light);
-
-  display: grid;
-  grid-template-columns: .7fr 2fr;
-  align-items: center;
-  gap: 40px;
-}
-
-.ritual-mark {
-  width: 155px;
-  height: 155px;
-
-  display: grid;
-  place-items: center;
-
-  border: 1px solid #dfbdc9;
-  border-radius: 50%;
-
-  color: var(--rose);
-  font-family: var(--serif);
-  font-size: 48px;
-  font-style: italic;
-}
-
-.ritual-mark span {
-  font-size: 25px;
-}
-
-.ritual-copy h2 {
-  margin: 12px 0 15px;
-
-  font-family: var(--serif);
-  font-size: clamp(30px,4vw,43px);
-  line-height: 1.2;
-  font-weight: 500;
-}
-
-.ritual-copy > p:last-child {
-  max-width: 620px;
-
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.9;
-}
-
-
-/* NEWSLETTER / CONTACT */
-
-.newsletter {
-  padding: 70px 20px 78px;
-
-  background: #fff;
-  text-align: center;
-
-  border-top: 1px solid #f3e8ec;
-}
-
-.newsletter h2 {
-  margin-bottom: 8px;
-}
-
-.newsletter-link {
-  display: inline-block;
-  margin-top: 22px;
-  padding-bottom: 5px;
-
-  border-bottom: 1px solid var(--rose);
-
-  color: var(--rose-dark);
-
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
-.newsletter-link span {
-  margin-left: 10px;
-}
-
-
-/* FOOTER */
-
-.site-footer {
-  padding: 36px 20px;
-
-  background: #3f3036;
-  color: white;
-  text-align: center;
-}
-
-.footer-logo {
-  display: inline-block;
-  font-size: 25px;
-}
-
-.footer-logo span {
-  color: #e5aabd;
-}
-
-.site-footer p {
-  margin: 5px 0 18px;
-
-  color: #d9c6cd;
-
-  font-family: var(--serif);
-  font-size: 13px;
-  font-style: italic;
-}
-
-.site-footer small {
-  color: #bdaab1;
-  font-size: 10px;
-  letter-spacing: .5px;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8fa">
+  <meta name="description" content="Discover thoughtful skincare essentials at Dew & Bloom.">
 
+  <title>Dew & Bloom | Thoughtful Skincare</title>
 
-/* CART AND PRODUCT DETAILS MODALS */
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-.modal-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 300;
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  <link rel="stylesheet" href="style.css">
+</head>
 
-  padding: 20px;
+<body>
 
-  background: rgba(39,25,31,.58);
-}
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    A little care goes a long way
+    <span>✦</span>
+    Discover your daily ritual
+  </div>
 
-.modal-content {
-  width: 100%;
-  max-width: 520px;
-  max-height: 86vh;
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
 
-  overflow-y: auto;
+      <a class="logo" href="#home">
+        dew & bloom<span>.</span>
+      </a>
 
-  padding: 27px;
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
 
-  background: white;
-  border: 1px solid var(--line);
+      <a class="cart-button" href="javascript:void(0)" aria-label="Open shopping cart">
+        <span aria-hidden="true">♡</span>
+        Bag
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
 
-  box-shadow: 0 25px 80px rgba(30,15,20,.2);
-}
+    </nav>
+  </header>
 
-.modal-content h2 {
-  margin: 12px 0 15px;
+  <main>
 
-  color: var(--ink);
-  font-family: var(--serif);
-  font-size: 27px;
-}
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
 
-.modal-content img {
-  width: 100%;
-  max-height: 250px;
+      <div class="hero-content">
 
-  object-fit: cover;
-  margin: 12px 0;
-}
+        <p class="eyebrow">
+          <span></span>
+          SKINCARE, MADE A LITTLE MORE PERSONAL
+        </p>
 
-.modal-content p {
-  color: var(--muted);
-  font-size: 13px;
-}
+        <h1>
+          Make room for
+          <br>
+          <em>your glow.</em>
+        </h1>
 
-.close-btn {
-  float: right;
+        <p class="hero-copy">
+          Thoughtful everyday essentials to help you
+          slow down, care for your skin and bloom
+          in your own way.
+        </p>
 
-  padding: 7px 12px;
+        <a href="#shop" class="shop-btn">
+          Explore the collection
+          <span>↗</span>
+        </a>
 
-  border: 1px solid var(--line);
+        <p class="hero-note">
+          A simple ritual. A softer moment. Just for you.
+        </p>
 
-  background: var(--blush-light);
-  color: var(--rose-dark);
+      </div>
 
-  font-size: 11px;
-}
+      <div class="hero-image">
 
-.cart-item {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
+        <img
+          src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=1000"
+          alt="Skincare products arranged in a soft, elegant setting"
+        >
 
-  padding: 15px 0;
+        <div class="hero-image-note">
+          <span>THE EVERYDAY EDIT</span>
+          <strong>Care that feels like you.</strong>
+        </div>
 
-  border-bottom: 1px solid var(--line);
-}
+      </div>
 
-.cart-item strong {
-  font-family: var(--serif);
-}
+      <span class="hero-decoration">✳</span>
 
-.cart-item button {
-  margin: 3px;
-  padding: 6px 10px;
+    </section>
 
-  border: 1px solid var(--line);
+    <!-- BENEFITS SECTION -->
+    <section class="benefits">
 
-  background: var(--blush-light);
-  color: var(--rose-dark);
-}
+      <div class="benefit-item">
+        <span class="benefit-icon">✧</span>
 
-.cart-total {
-  margin-top: 20px;
+        <div>
+          <h3>Thoughtful essentials</h3>
+          <p>Made for everyday rituals</p>
+        </div>
+      </div>
 
-  color: var(--ink) !important;
-  font-size: 19px !important;
-  font-weight: 700;
-}
+      <div class="benefit-item">
+        <span class="benefit-icon">♡</span>
 
+        <div>
+          <h3>A moment for you</h3>
+          <p>Little pauses, lovely routines</p>
+        </div>
+      </div>
 
-/* TABLET RESPONSIVENESS */
+      <div class="benefit-item">
+        <span class="benefit-icon">❀</span>
 
-@media (max-width: 900px) {
+        <div>
+          <h3>Beauty in simplicity</h3>
+          <p>Keep your routine uncomplicated</p>
+        </div>
+      </div>
 
-  .navbar {
-    padding: 13px 22px;
-  }
+    </section>
 
-  .nav-links {
-    gap: 18px;
-  }
+    <!-- SHOP SECTION -->
+    <section id="shop" class="shop-section">
 
-  .hero {
-    gap: 35px;
-    padding: 60px 30px;
-  }
+      <div class="section-heading">
 
-  .shop-toolbar {
-    align-items: flex-start;
-    flex-direction: column;
-  }
+        <p class="section-subtitle">
+          THE DEW & BLOOM EDIT
+        </p>
 
-  .product-container {
-    grid-template-columns: repeat(2,minmax(0,1fr));
-  }
+        <h2>Find your feel-good essentials.</h2>
 
-  .ritual-banner {
-    margin-left: 25px;
-    margin-right: 25px;
-  }
+        <p>
+          Explore the little things that make
+          your daily routine feel special.
+        </p>
 
-}
+      </div>
 
+      <!-- SEARCH, CATEGORY AND SORT -->
+      <div class="shop-toolbar">
 
-/* MOBILE RESPONSIVENESS */
+        <div class="shop-controls">
 
-@media (max-width: 650px) {
+          <label class="search-wrap">
+            <span>⌕</span>
 
-  .announcement-bar {
-    font-size: 8px;
-    letter-spacing: 1px;
-  }
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Search your skincare..."
+              aria-label="Search skincare products"
+            >
+          </label>
 
-  .navbar {
-    min-height: auto;
+          <select id="categoryFilter" aria-label="Filter by category">
 
-    flex-wrap: wrap;
-    justify-content: center;
+            <option value="all">All categories</option>
+            <option value="Serum">Serums</option>
+            <option value="Cleanser">Cleansers</option>
+            <option value="Moisturizer">Moisturizers</option>
+            <option value="Cream">Creams</option>
+            <option value="Mist">Face mists</option>
+            <option value="Toner">Toners</option>
+            <option value="Sunscreen">Sunscreens</option>
+            <option value="Face Oil">Face oils</option>
+            <option value="Mask">Face masks</option>
 
-    gap: 12px 20px;
-    padding: 13px 16px;
-  }
+          </select>
 
-  .logo {
-    font-size: 26px;
-  }
+          <select id="sortProducts" aria-label="Sort products">
 
-  .nav-links {
-    order: 3;
+            <option value="default">Sort: Featured</option>
+            <option value="low">Price: Low to high</option>
+            <option value="high">Price: High to low</option>
+            <option value="name">Name: A to Z</option>
 
-    width: 100%;
+          </select>
 
-    justify-content: center;
-    gap: 19px;
-  }
+        </div>
 
-  .nav-links a {
-    font-size: 10px;
-  }
+        <p class="toolbar-note">
+          A little something for your everyday
+        </p>
 
-  .cart-button {
-    padding: 7px 12px;
-  }
+      </div>
 
-  .hero {
-    grid-template-columns: 1fr;
+      <!-- PRODUCTS ARE GENERATED BY JAVASCRIPT -->
+      <div
+        id="productContainer"
+        class="product-container"
+        aria-live="polite">
+      </div>
 
-    padding: 52px 22px 65px;
-    gap: 32px;
+    </section>
 
-    text-align: center;
-  }
+    <!-- ABOUT SECTION -->
+    <section class="ritual-banner" id="about">
 
-  .hero-content {
-    margin: auto;
-  }
+      <div class="ritual-mark">
+        d<span>&</span>b
+      </div>
 
-  .eyebrow {
-    justify-content: center;
-    font-size: 9px;
-    letter-spacing: 1.5px;
-  }
+      <div class="ritual-copy">
 
-  .hero h1 {
-    font-size: 53px;
-  }
+        <p class="section-subtitle">
+          A NOTE FROM US
+        </p>
 
-  .hero-copy {
-    margin-left: auto;
-    margin-right: auto;
-  }
+        <h2>
+          Beauty begins with
+          <br>
+          <em>making time for yourself.</em>
+        </h2>
 
-  .hero-note {
-    font-size: 12px;
-  }
+        <p>
+          At Dew & Bloom, we believe skincare
+          is more than a routine. It is a moment
+          to slow down, reconnect and care for
+          yourself—one little step at a time.
+        </p>
 
-  .hero-image {
-    min-height: 300px;
-    margin-right: 10px;
-  }
+      </div>
 
-  .hero-image img {
-    min-height: 300px;
-    max-height: 350px;
-  }
+    </section>
 
-  .hero-decoration {
-    display: none;
-  }
+    <!-- CONTACT SECTION -->
+    <section class="newsletter" id="contact">
 
-  .benefits {
-    grid-template-columns: 1fr;
-    gap: 17px;
-    padding: 25px 20px;
-  }
+      <p class="section-subtitle">
+        A LITTLE LOVE IN YOUR INBOX
+      </p>
 
-  .benefit-item {
-    justify-content: flex-start;
-    max-width: 250px;
-    width: 100%;
-    margin: auto;
-  }
+      <h2>Stay in the bloom.</h2>
 
-  .shop-section {
-    padding: 68px 17px 75px;
-  }
+      <p>
+        Follow along for skincare inspiration
+        and little reminders to care for you.
+      </p>
 
-  .section-heading {
-    margin-bottom: 30px;
-  }
+      <a
+        class="newsletter-link"
+        href="mailto:hello@dewandbloom.example">
 
-  .shop-toolbar {
-    margin-bottom: 20px;
-  }
+        Say hello <span>↗</span>
 
-  .shop-controls {
-    width: 100%;
+      </a>
 
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-  }
+    </section>
 
-  .search-wrap {
-    min-width: 0;
-    grid-column: 1 / -1;
-  }
+  </main>
 
-  .shop-controls select {
-    width: 100%;
-    min-width: 0;
-  }
+  <!-- FOOTER -->
+  <footer class="site-footer">
 
-  .toolbar-note {
-    display: none;
-  }
+    <a class="logo footer-logo" href="#home">
+      dew & bloom<span>.</span>
+    </a>
 
-  .product-container {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    padding: 0;
-  }
+    <p>
+      Thoughtful skincare for your everyday.
+    </p>
 
-  .product-card img {
-    height: 280px;
-  }
+    <small>
+      © 2026 Dew & Bloom. All rights reserved.
+    </small>
 
-  .ritual-banner {
-    grid-template-columns: 1fr;
-    justify-items: center;
+  </footer>
 
-    text-align: center;
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
 
-    margin: 0 17px 65px;
-    padding: 42px 23px;
-
-    gap: 25px;
-  }
-
-  .ritual-mark {
-    width: 115px;
-    height: 115px;
-    font-size: 38px;
-  }
-
-  .newsletter {
-    padding: 55px 20px;
-  }
-
-}
-
-
-/* REDUCED MOTION ACCESSIBILITY */
-
-@media (prefers-reduced-motion: reduce) {
-
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    transition: none !important;
-    animation: none !important;
-  }
-
-}
+</body>
+</html>
